@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ข้อที่ 2 - ภูมิปัญญาท้องถิ่นสงขลา</title>
+    <style>
+        /* (สไตล์เดิมย่อไว้เหมือนต้นฉบับ) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Sarabun', 'Segoe UI', Tahoma, sans-serif; background: linear-gradient(rgba(41, 128, 185, 0.15), rgba(26, 188, 156, 0.15)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect fill="%23a8d8ea" width="80" height="80"/><path d="M0 0 Q40 20 80 0 V80 Q40 60 0 80 Z" fill="%2387ceeb" opacity="0.3"/></svg>'); background-size: cover, 150px 150px; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 15px; position: relative; }
+        body::before { content: '🐟'; position: absolute; font-size: clamp(60px, 10vw, 120px); opacity: 0.1; top: 15%; left: 8%; animation: swim 8s ease-in-out infinite; }
+        body::after { content: '⛵'; position: absolute; font-size: clamp(60px, 10vw, 100px); opacity: 0.12; bottom: 15%; right: 8%; animation: sail 10s ease-in-out infinite; }
+        @keyframes swim { 0%, 100% { transform: translateX(0px) translateY(0px); } 50% { transform: translateX(30px) translateY(-20px); } }
+        @keyframes sail { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-40px); } }
+        .container { background: linear-gradient(135deg, #e8f4f8 0%, #f0f9ff 100%); border-radius: clamp(15px, 3vw, 30px); box-shadow: 0 10px 40px rgba(41, 128, 185, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.9); max-width: 900px; width: 100%; padding: clamp(20px, 4vw, 50px); border: clamp(4px, 0.8vw, 8px) solid #2980b9; position: relative; animation: fadeIn 0.8s ease-in; }
+        .container::before { content: ''; position: absolute; top: -4px; left: -4px; right: -4px; bottom: -4px; background: linear-gradient(45deg, #5dade2, #3498db, #2980b9); border-radius: clamp(17px, 3.2vw, 32px); z-index: -1; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-30px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .decoration-top { text-align: center; font-size: clamp(24px, 5vw, 40px); margin-bottom: clamp(10px, 2vw, 15px); filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.2)); }
+        .question-badge { display: inline-block; background: linear-gradient(135deg, #2980b9 0%, #1a5490 100%); color: #ffffff; padding: clamp(8px, 1.5vw, 12px) clamp(15px, 3vw, 30px); border-radius: clamp(15px, 3vw, 30px); font-size: clamp(16px, 2.2vw, 20px); font-weight: 700; margin-bottom: clamp(12px, 2vw, 20px); box-shadow: 0 4px 15px rgba(41, 128, 185, 0.4); border: clamp(2px, 0.3vw, 3px) solid #85c1e9; text-shadow: 1px 1px 2px rgba(0,0,0,0.3); }
+        h1 { color: #1a5490; text-align: center; margin-bottom: clamp(12px, 2.5vw, 20px); font-size: clamp(22px, 4vw, 36px); text-shadow: 2px 2px 4px rgba(133, 193, 233, 0.3); font-weight: 800; line-height: 1.3; }
+        .name-input-section { margin-bottom: clamp(20px, 3vw, 30px); text-align: center; }
+        .name-input-section label { display: block; color: #1a5490; font-size: clamp(16px, 2vw, 18px); font-weight: 600; margin-bottom: 10px; }
+        .name-input-section select { width: 100%; max-width: 400px; padding: clamp(10px, 2vw, 15px); font-size: clamp(16px, 2vw, 18px); border: 3px solid #85c1e9; border-radius: 10px; background: #f0f9ff; color: #1a5490; font-weight: 600; text-align: center; appearance: none; }
+        .subtitle { text-align: center; color: #2980b9; font-size: clamp(14px, 2vw, 18px); margin-bottom: clamp(18px, 3vw, 30px); font-style: italic; }
+        .question { font-size: clamp(16px, 2.2vw, 21px); font-weight: 700; color: #0d3d5c; margin-bottom: clamp(20px, 3vw, 30px); padding: clamp(18px, 3vw, 28px); background: linear-gradient(135deg, #d6eaf8 0%, #aed6f1 100%); border-radius: clamp(12px, 2vw, 20px); border-left: clamp(5px, 1vw, 8px) solid #2980b9; border-right: clamp(5px, 1vw, 8px) solid #2980b9; line-height: 1.8; box-shadow: 0 5px 20px rgba(41, 128, 185, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.5); }
+        .options { display: flex; flex-direction: column; gap: clamp(12px, 2vw, 18px); margin-bottom: clamp(20px, 3.5vw, 35px); }
+        .option { padding: clamp(14px, 2.2vw, 20px) clamp(16px, 3vw, 28px); background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%); border: clamp(2px, 0.3vw, 3px) solid #85c1e9; border-radius: clamp(10px, 1.5vw, 15px); cursor: pointer; transition: all 0.4s ease; font-size: clamp(15px, 2vw, 18px); display: flex; align-items: center; box-shadow: 0 3px 10px rgba(41, 128, 185, 0.15); position: relative; overflow: hidden; line-height: 1.5; }
+        .option::before { content: '🌊'; position: absolute; right: 15px; font-size: clamp(18px, 3vw, 24px); opacity: 0; transition: all 0.3s ease; }
+        .option:hover { border-color: #2980b9; background: linear-gradient(135deg, #e8f6ff 0%, #d6eaf8 100%); transform: translateX(clamp(5px, 1vw, 10px)) scale(1.02); box-shadow: 0 6px 20px rgba(41, 128, 185, 0.3); }
+        .option:hover::before { opacity: 1; right: 20px; }
+        .option input[type="radio"] { margin-right: clamp(10px, 2vw, 18px); cursor: pointer; width: clamp(18px, 2.5vw, 22px); height: clamp(18px, 2.5vw, 22px); accent-color: #2980b9; flex-shrink: 0; }
+        .option.correct { background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%); border-color: #2e7d32; font-weight: 700; animation: correctPulse 0.6s ease; }
+        .option.correct::before { content: '✓'; opacity: 1; color: #2e7d32; font-size: clamp(20px, 3.5vw, 28px); }
+        @keyframes correctPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .option.incorrect { background: linear-gradient(135deg, #ffcdd2 0%, #ef9a9a 100%); border-color: #c62828; animation: shake 0.5s ease; }
+        .option.incorrect::before { content: '✗'; opacity: 1; color: #c62828; font-size: clamp(20px, 3.5vw, 28px); }
+        @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+        .option.disabled { cursor: not-allowed; opacity: 0.85; }
+        .submit-btn { display: block; width: 100%; padding: clamp(14px, 2.5vw, 20px); background: linear-gradient(135deg, #2980b9 0%, #1a5490 100%); color: #ffffff; border: clamp(2px, 0.4vw, 4px) solid #85c1e9; border-radius: clamp(10px, 1.5vw, 15px); font-size: clamp(17px, 2.5vw, 22px); font-weight: 700; cursor: pointer; transition: all 0.4s ease; box-shadow: 0 6px 20px rgba(41, 128, 185, 0.4); text-shadow: 1px 1px 2px rgba(0,0,0,0.3); }
+        .submit-btn:hover:not(:disabled) { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(41, 128, 185, 0.5); border-color: #ffffff; }
+        .submit-btn:disabled { background: linear-gradient(135deg, #a0a0a0 0%, #808080 100%); cursor: not-allowed; transform: none; color: #e0e0e0; }
+        .result { margin-top: clamp(20px, 3vw, 30px); padding: clamp(20px, 3vw, 30px); background: linear-gradient(135deg, #2980b9 0%, #1a5490 100%); color: #ffffff; border-radius: clamp(12px, 2vw, 20px); text-align: center; font-size: clamp(17px, 2.5vw, 22px); font-weight: 700; display: none; animation: slideIn 0.6s ease-out; box-shadow: 0 8px 25px rgba(41, 128, 185, 0.5); border: clamp(2px, 0.4vw, 4px) solid #85c1e9; }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(30px) scale(0.9); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .result.show { display: block; }
+        .result-icon { font-size: clamp(40px, 8vw, 60px); margin-bottom: clamp(10px, 2vw, 15px); animation: bounce 1s ease infinite; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .explanation { margin-top: clamp(15px, 2.5vw, 20px); padding: clamp(16px, 3vw, 25px); background: rgba(255, 255, 255, 0.15); border-radius: clamp(10px, 1.5vw, 15px); font-size: clamp(14px, 2vw, 17px); line-height: 1.8; text-align: left; backdrop-filter: blur(10px); border: 2px solid rgba(255, 255, 255, 0.3); }
+        .decoration-bottom { text-align: center; font-size: clamp(20px, 4vw, 30px); margin-top: clamp(15px, 3vw, 25px); opacity: 0.6; }
+        @media (max-width: 768px) { body { padding: 10px; } .option:hover { transform: translateX(5px) scale(1.01); } }
+        @media (min-width: 1200px) { .container { max-width: 1000px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="decoration-top">🐠 🦐 🦀</div>
+        <div class="question-badge">ข้อที่ 2</div>
+        <h1>🌴 ภูมิปัญญาท้องถิ่นสงขลา 🌴</h1>
+        <p class="subtitle">เมืองท่า ทะเลสวย วิถีชีวิตชาวประมง</p>
+
+        <div class="name-input-section">
+            <label for="groupSelect">👥 กรุณาเลือกกลุ่มของคุณ:</label>
+            <select id="groupSelect" required>
+                <option value="" selected>-- เลือกกลุ่ม (กลุ่ม 1 ถึง 6) --</option>
+                <option value="1">กลุ่ม 1</option>
+                <option value="2">กลุ่ม 2</option>
+                <option value="3">กลุ่ม 3</option>
+                <option value="4">กลุ่ม 4</option>
+                <option value="5">กลุ่ม 5</option>
+                <option value="6">กลุ่ม 6</option>
+            </select>
+        </div>
+
+        <div class="question">
+            ข้อใดกล่าวถึงลักษณะภูมิปัญญาท้องถิ่นของอำเภอเมืองสงขลาได้ถูกต้องที่สุด
+        </div>
+
+        <div class="options" id="options">
+            <label class="option">
+                <input type="radio" name="answer" value="0">
+                <span>ก. การค้าชายแดนและเศรษฐกิจ</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="1">
+                <span>ข. การทำสวนยางพารา</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="2">
+                <span>ค. การประมงพื้นบ้านและอาหารท้องถิ่น</span>
+            </label>
+            <label class="option">
+                <input type="radio" name="answer" value="3">
+                <span>ง. การเกษตรในพื้นที่ภูเขา</span>
+            </label>
+        </div>
+
+        <button class="submit-btn" id="submitBtn">ส่งคำตอบ</button>
+
+        <div class="result" id="result">
+            <div class="result-icon" id="resultIcon"></div>
+            <div id="resultText"></div>
+            <div class="explanation">
+                <strong>💡 คำอธิบาย:</strong><br>
+                อำเภอเมืองสงขลาตั้งอยู่ติดทะเล จึงมีภูมิปัญญาท้องถิ่นที่โดดเด่นเกี่ยวกับการประมงพื้นบ้าน เช่น การทำประมง การแปรรูปอาหารทะเล และอาหารท้องถิ่นที่มีชื่อเสียง เช่น ขนมจีนน้ำยาปลา หมูย่าง สะตอผัดกุ้ง
+            </div>
+        </div>
+
+        <div class="decoration-bottom">🐚 🌊 🏖️</div>
+    </div>
+
+    <script>
+        const correctAnswer = 2;
+        let userAnswer = null;
+
+        const submitBtn = document.getElementById('submitBtn');
+        const resultDiv = document.getElementById('result');
+        const resultIcon = document.getElementById('resultIcon');
+        const resultText = document.getElementById('resultText');
+        const options = document.querySelectorAll('.option');
+        const groupSelect = document.getElementById('groupSelect');
+
+        function saveScore(score) {
+            const group = groupSelect.value || '';
+            if (!group) return;
+            try {
+                const key = 'quizGroupScores';
+                const groups = JSON.parse(localStorage.getItem(key) || '[]');
+                const existing = groups.find(g => g.group === group);
+                if (existing) {
+                    existing.question2 = score;
+                    existing.total = (existing.question1 || 0) + (existing.question2 || 0) + (existing.question3 || 0);
+                    existing.lastUpdate = new Date().toISOString();
+                } else {
+                    groups.push({
+                        group: group,
+                        question1: 0,
+                        question2: score,
+                        question3: 0,
+                        total: score,
+                        lastUpdate: new Date().toISOString()
+                    });
+                }
+                localStorage.setItem(key, JSON.stringify(groups));
+                console.log('Group scores saved:', groups);
+            } catch (err) {
+                console.error('Error saving group score:', err);
+            }
+        }
+
+        document.querySelectorAll('input[name="answer"]').forEach((radio) => {
+            radio.addEventListener('change', (e) => {
+                userAnswer = parseInt(e.target.value);
+            });
+        });
+
+        submitBtn.addEventListener('click', () => {
+            if (!groupSelect.value) {
+                alert('🙏 กรุณาเลือกกลุ่มของคุณก่อน');
+                groupSelect.focus();
+                return;
+            }
+
+            if (userAnswer === null) {
+                alert('🙏 กรุณาเลือกคำตอบก่อนส่ง');
+                return;
+            }
+
+            options.forEach((option, index) => {
+                const radio = option.querySelector('input');
+                radio.disabled = true;
+                option.classList.add('disabled');
+
+                if (index === correctAnswer) {
+                    option.classList.add('correct');
+                } else if (userAnswer === index) {
+                    option.classList.add('incorrect');
+                }
+            });
+
+            submitBtn.disabled = true;
+
+            const isCorrect = userAnswer === correctAnswer;
+            const score = isCorrect ? 1 : 0;
+
+            if (isCorrect) {
+                resultIcon.textContent = '🎉';
+                resultText.innerHTML = '<strong>ถูกต้อง!</strong><br>ยอดเยี่ยม! กลุ่มของคุณได้ 1 คะแนนสำหรับข้อที่ 2';
+            } else {
+                resultIcon.textContent = '🙏';
+                resultText.innerHTML = '<strong>ไม่เป็นไร!</strong><br>คำตอบที่ถูกต้องคือ ค.<br>กลุ่มของคุณได้ 0 คะแนนสำหรับข้อที่ 2';
+            }
+
+            resultDiv.classList.add('show');
+            saveScore(score);
+        });
+    </script>
+</body>
+</html>
